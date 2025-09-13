@@ -11,7 +11,7 @@ public class DemoApplication {
     
     @GetMapping("/")
     public String hello() {
-        return "Hello from Spring Boot CI/CD Pipeline on AWS!";
+        return "Hello from AUTOMATED Spring Boot CI/CD Pipeline on AWS - Updated!";
     }
     
     @GetMapping("/health")
